@@ -1,0 +1,6 @@
+pyautogui==0.9.54
+pyobjc-core==10.1
+pyobjc-framework-Cocoa==10.1
+pyobjc-framework-Quartz==10.1
+pillow==10.2.0
+opencv-python==4.9.0.80
